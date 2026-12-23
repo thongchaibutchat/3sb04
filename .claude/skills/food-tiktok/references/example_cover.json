@@ -1,0 +1,70 @@
+{
+ "out": "cover.jpg",
+ "video": "clips/main.mov",
+ "t": 60.3,
+ "bg_blur": 14,
+ "bg_dim": 0.7,
+ "layers": [
+  {
+   "type": "cut",
+   "video": "clips/main.mov",
+   "t": 60.3,
+   "crop": [
+    0,
+    0.18,
+    1,
+    1
+   ],
+   "h": 1250,
+   "x": 540,
+   "y": 1360
+  },
+  {
+   "type": "cut",
+   "video": "clips/main.mov",
+   "t": 112.6,
+   "crop": [
+    0,
+    0.38,
+    0.62,
+    0.98
+   ],
+   "h": 620,
+   "x": 250,
+   "y": 1560,
+   "rot": 8
+  },
+  {
+   "type": "pill",
+   "text": "ชื่อตลาด/ร้าน",
+   "y": 330,
+   "rot": -2,
+   "size": 112,
+   "max_w": 1010
+  },
+  {
+   "type": "sparkle",
+   "x": 70,
+   "y": 230
+  },
+  {
+   "type": "highlight",
+   "text": "เมนู 1 • เมนู 2 • เมนู 3",
+   "y": 500,
+   "rot": -2,
+   "size": 84
+  },
+  {
+   "type": "chip",
+   "text": "สถานที่",
+   "y": 625
+  },
+  {
+   "type": "emoji",
+   "e": "🤤",
+   "x": 900,
+   "y": 820,
+   "size": 140
+  }
+ ]
+}
