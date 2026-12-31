@@ -1,0 +1,160 @@
+{
+ "out": "out/my_food_90s.mp4",
+ "bpm": 118,
+ "music": "auto",
+ "audio": "mute",
+ "grade": "food",
+ "voice_gain": 1.25,
+ "segments": [
+  {
+   "src": "clips/main.mov",
+   "in": 32.4,
+   "fx": "slow",
+   "speed": 0.5,
+   "dur": 3.0,
+   "zoom": "in",
+   "music": "half",
+   "text": [
+    {
+     "style": "hook",
+     "t": "3 เมนู*เด็ด*!",
+     "pos": [
+      540,
+      900
+     ],
+     "at": 0.35
+    }
+   ],
+   "stickers": [
+    {
+     "type": "pill",
+     "text": "ชื่อตลาด/ร้าน",
+     "size": 104,
+     "y": 560,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    "whoosh@0",
+    "boom*0.8@0.35"
+   ]
+  },
+  {
+   "src": "assets/intro.mp4",
+   "in": 0,
+   "dur": 1.4,
+   "grade": "none",
+   "music": "stop",
+   "auto_scratch": false,
+   "sfx": [
+    "boom@0.5"
+   ]
+  },
+  {
+   "src": "clips/main.mov",
+   "in": 6.95,
+   "dur": 2.5,
+   "music": "drop",
+   "zoom": "in",
+   "stickers": [
+    {
+     "type": "chip",
+     "text": "ชื่อสถานที่",
+     "y": 330,
+     "anim": "slide"
+    }
+   ]
+  },
+  {
+   "src": "clips/main.mov",
+   "in": 23.4,
+   "dur": 2.4,
+   "zoom": "in",
+   "cut": "smash",
+   "text": [
+    {
+     "style": "step",
+     "t": "เมนู 1"
+    }
+   ]
+  },
+  {
+   "src": "clips/main.mov",
+   "in": 25.0,
+   "fx": "ramp",
+   "ramp_at": 0.4,
+   "speed": 0.5,
+   "dur": 2.8,
+   "zoom": "crash",
+   "music": "half",
+   "text": [
+    {
+     "style": "label",
+     "t": "เฉือนสดๆ",
+     "pos": [
+      540,
+      1180
+     ],
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "src": "clips/main.mov",
+   "in": 42.65,
+   "fx": "freeze",
+   "dur": 0.5,
+   "freeze": 1.2,
+   "music": "stop",
+   "shake": true,
+   "text": [
+    {
+     "style": "meme",
+     "t": "ฟินนน!",
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    "boing@0.5"
+   ]
+  },
+  {
+   "src": "assets/outro.mp4",
+   "in": 0,
+   "dur": 4.6,
+   "grade": "none",
+   "music": "soft",
+   "auto_scratch": false
+  }
+ ],
+ "voice": [
+  {
+   "src": "sep/vocals.wav",
+   "in": 7.04,
+   "dur": 2.36,
+   "seg": 2,
+   "off": 0.09,
+   "cap": [
+    [
+     0,
+     2.4,
+     "เราจะไปตามหา|ของอร่อย|*ที่สุดในตลาด*"
+    ]
+   ]
+  },
+  {
+   "src": "sep/vocals.wav",
+   "in": 37.55,
+   "dur": 2.0,
+   "seg": 3,
+   "off": 0.1,
+   "cap": [
+    [
+     0,
+     2.05,
+     "อันนี้จะเป็น|ตัว*เคบับไก่*"
+    ]
+   ]
+  }
+ ]
+}
